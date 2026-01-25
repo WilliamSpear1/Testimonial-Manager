@@ -171,6 +171,8 @@ misc.xml
 vcs.xml
 Testimonial-Manager.iml
 *.gradle
+!build.gradle
+!settings.gradle
 
 # End of https://www.toptal.com/developers/gitignore/api/java,intellij,gradle
 gradle/wrapper/gradle-wrapper.jar
