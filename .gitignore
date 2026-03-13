@@ -26,7 +26,6 @@
 .idea/**/dynamic.xml
 .idea/**/uiDesigner.xml
 .idea/**/dbnavigator.xml
-.idea/**
 
 # Gradle
 .idea/**/gradle.xml
@@ -166,13 +165,12 @@ gradle-app.setting
 ### Gradle Patch ###
 # Java heap dump
 *.hprof
-copilot.*
-misc.xml
-vcs.xml
-Testimonial-Manager.iml
-*.gradle
-!build.gradle
-!settings.gradle
 
 # End of https://www.toptal.com/developers/gitignore/api/java,intellij,gradle
-gradle/wrapper/gradle-wrapper.jar
+
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin
+.env
