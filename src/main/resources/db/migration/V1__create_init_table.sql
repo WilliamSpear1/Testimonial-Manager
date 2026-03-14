@@ -17,7 +17,7 @@ CREATE TABLE Review (
 );
 CREATE INDEX idx_review_employee_id ON Review(employee_id);
 
-CREATE TABLE Service  (
+CREATE TABLE Service (
     id UUID,
     employee_id UUID NOT NULl,
     service VARCHAR(200),
