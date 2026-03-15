@@ -7,7 +7,7 @@ WORKDIR /app
 
 COPY --chown=gradle:gradle gradlew . .
 
-RUN ./gradlew bootJar --no-daemon
+RUN ./gradlew clean bootJar --no-daemon
 
 # -----------------------------------
 # Stage 2: Run the application with a lightweight JRE.
@@ -22,6 +22,6 @@ USER spring:spring
 
 COPY --from=builder /app/build/libs/*.jar app.jar
 
-EXPOSE 8087
+EXPOSE 8080
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
